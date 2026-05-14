@@ -123,6 +123,7 @@ export default function FAQ() {
           src={footerDecor}
           alt="Decorative Base"
           className="absolute inset-0 h-full w-full object-contain object-bottom"
+          loading="lazy"
         />
       </div>
     </section>

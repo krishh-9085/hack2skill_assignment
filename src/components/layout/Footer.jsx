@@ -12,6 +12,7 @@ export default function Footer() {
           src={footerDecor}
           alt="Footer Decorative"
           className="absolute inset-0 h-full w-full object-contain object-bottom scale-150 translate-y-1/4"
+          loading="lazy"
         />
       </div>
 

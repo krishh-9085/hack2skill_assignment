@@ -80,6 +80,7 @@ function ImgTile({
         alt={alt}
         className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out
           group-hover:scale-[1.08] brightness-[0.88] group-hover:brightness-100"
+        loading="lazy"
       />
       <div
         className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
@@ -178,7 +179,7 @@ export default function WhatIsHackathon() {
               <div className="relative group w-full sm:w-auto">
                 <CornerBrackets />
                 <div className="px-5 md:px-8 py-3 md:py-5 bg-white/[0.03] border border-white/10 backdrop-blur-md">
-                  <time 
+                  <time
                     dateTime={deadline ? deadline.toISOString() : undefined}
                     className="text-white font-medium text-base md:text-lg tracking-widest inline-block"
                   >

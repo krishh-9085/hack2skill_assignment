@@ -137,7 +137,7 @@ export default function WhyParticipate() {
             }}
             className="relative z-20 w-[120px] h-[160px]"
           >
-            <img src={astronautImage} alt="astronaut" className="absolute inset-0 h-full w-full object-contain" />
+            <img src={astronautImage} alt="astronaut" className="absolute inset-0 h-full w-full object-contain" loading="lazy" />
           </motion.div>
         </div>
 
@@ -169,7 +169,7 @@ export default function WhyParticipate() {
           className="relative bg-[#7C3AED] py-10 pl-20 pr-10 w-[32%] z-20 flex flex-col gap-10 text-right"
         >
           <div className="absolute right-0 top-0 h-full flex flex-row items-center translate-x-full pointer-events-none">
-            <div className="flex flex-col gap-15">
+            <div className="flex flex-col gap-10">
               <div className="flex items-center">
                 <div className="-ml-5 w-[20px] h-[60px] bg-white" />
                 <div className="w-[80px] h-[60px] bg-[#7C3AED]" />
@@ -304,7 +304,7 @@ export default function WhyParticipate() {
             }}
             className="relative z-20 w-[280px] h-[350px]"
           >
-            <img src={astronautImage} alt="astronaut" className="absolute inset-0 h-full w-full object-contain" />
+            <img src={astronautImage} alt="astronaut" className="absolute inset-0 h-full w-full object-contain" loading="lazy" />
           </motion.div>
         </div>
 
@@ -316,7 +316,7 @@ export default function WhyParticipate() {
           className="relative bg-[#7C3AED] py-10 pr-20 pl-10 w-[32%] z-20 flex flex-col gap-10 text-left ml-auto"
         >
           <div className="absolute left-0 top-0 h-full flex flex-row-reverse items-center translate-x-[-100%] pointer-events-none">
-            <div className="flex flex-col gap-15">
+            <div className="flex flex-col gap-10">
               <div className="flex items-center flex-row-reverse">
                 <div className="-mr-5 w-[20px] h-[60px] bg-white" />
                 <div className="w-[80px] h-[60px] bg-[#7C3AED]" />
