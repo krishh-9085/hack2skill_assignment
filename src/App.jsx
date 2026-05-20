@@ -8,6 +8,7 @@ const AboutSection = lazy(() => import("./components/sections/AboutSection"));
 const HowToParticipate = lazy(() => import("./components/sections/HowToParticipate"));
 const Challenges = lazy(() => import("./components/sections/Challenges"));
 const Timeline = lazy(() => import("./components/sections/Timeline"));
+const WhatIsHackathon = lazy(() => import("./components/sections/WhatIsHackathon"));
 const WhyParticipate = lazy(() => import("./components/sections/WhyParticipate"));
 const Rewards = lazy(() => import("./components/sections/Rewards"));
 const FAQ = lazy(() => import("./components/sections/FAQ"));
@@ -31,6 +32,7 @@ export default function App() {
             <HowToParticipate />
             <Challenges />
             <Timeline />
+            <WhatIsHackathon/>
             <WhyParticipate />
             <Rewards />
             <FAQ />
